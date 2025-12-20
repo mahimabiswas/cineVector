@@ -1,11 +1,12 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
+/* #root {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+} */
 
-.logo {
+
+/* .logo {
   height: 6em;
   padding: 1.5em;
   will-change: filter;
@@ -39,4 +40,20 @@
 
 .read-the-docs {
   color: #888;
+} */
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color:  #edede7;
+}
+
+#root {
+  width: 100%;
 }
